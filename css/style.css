@@ -335,13 +335,15 @@ textarea {
 
 .section-heading {
     display: flex;
+    flex-direction: column; /* Apila el label (CURSOS) y el título verticalmente */
+    align-items: flex-start;  /* Los alinea estrictamente a la izquierda */
+    text-align: left;         /* Asegura que el texto respete la izquierda */
+    margin-bottom: 30px;      /* Espacio antes de que empiecen las tarjetas */
+}
 
-    justify-content: space-between;
-    align-items: end;
 
-    gap: 40px;
-
-    margin-bottom: 60px;
+.section-heading .section-label {
+    margin-bottom: 8px; 
 }
 
 .section-heading > p {
@@ -508,6 +510,10 @@ textarea {
     letter-spacing: 0.1em;
 }
 
+p {
+    text-align: justify;
+    text-justify: inter-word;
+}
 
 /* =====================================================
    ABOUT
