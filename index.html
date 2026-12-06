@@ -54,11 +54,11 @@
                     Sobre mí
                 </a>
 
-                <!-- <a href="#galeria"
-                    data-es="Galería"
-                    data-it="Galleria">
-                    Galería
-                </a> -->
+                <a href="#productos"
+                    data-es="Productos"
+                    data-it="Prodotti">
+                    Productos
+                </a>
 
                 <a href="#contacto"
                     data-es="Contacto"
@@ -557,71 +557,145 @@
         </section>
 
 
-        <!-- ================= GALERÍA ================= -->
-
-        <!-- <section id="galeria" class="gallery">
+       <!-- ================= PRODUCTOS ================= -->
+        <section id="productos" class="products">
 
             <div class="container">
 
                 <div class="section-heading">
 
                     <p class="section-label"
-                        data-es="GALERÍA"
-                        data-it="GALLERIA">
-                        GALERÍA
+                        data-es="PRODUCTOS"
+                        data-it="PRODOTTI">
+                        PRODUCTOS
                     </p>
 
                     <h2
-                        data-es="Italiano, cultura y momentos"
-                        data-it="Italiano, cultura e momenti">
-                        Italiano, cultura y momentos
+                        data-es="Materiales y productos"
+                        data-it="Materiali e prodotti">
+                        Materiales y productos
                     </h2>
 
                 </div>
 
+                <div class="products-grid">
 
-                <div class="gallery-grid">
+                    <!-- PRODUCTO 1 -->
+                    <article class="product-card">
 
-                    <div class="gallery-item">
-                        <img
-                            src="images/gallery-01.jpg"
-                            alt="Italiano y cultura"
-                            loading="lazy">
-                    </div>
+                        <div class="product-image">
+                            <img
+                                src="productos/producto-01.jpg"
+                                alt="Señal Buon Natale"
+                                loading="lazy">
+                        </div>
 
-                    <div class="gallery-item">
-                        <img
-                            src="images/gallery-02.jpg"
-                            alt="Actividad de italiano"
-                            loading="lazy">
-                    </div>
+                        <div class="product-content">
 
-                    <div class="gallery-item">
-                        <img
-                            src="images/gallery-03.jpg"
-                            alt="Cultura italiana"
-                            loading="lazy">
-                    </div>
+                            <h3
+                                data-es="Buon natale decoración"
+                                data-it="Bowl Natale decorazione">
+                                Buon natale marco de puerta
+                            </h3>
 
-                    <div class="gallery-item">
-                        <img
-                            src="images/gallery-04.jpg"
-                            alt="Material de italiano"
-                            loading="lazy">
-                    </div>
+                            <p class="product-price"
+                                data-es="$ 15.000"
+                                data-it="€ 15">
+                                $ 15.000
+                            </p>
 
-                    <div class="gallery-item">
-                        <img
-                            src="images/gallery-05.jpg"
-                            alt="Experiencia de aprendizaje"
-                            loading="lazy">
-                    </div>
+                            <button
+                                type="button"
+                                class="course-button"
+                                data-course="Productos - Buon natale decoración"
+                                data-es="CONSULTAR"
+                                data-it="RICHIEDI INFO">
+                                CONSULTAR
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PRODUCTO 2 -->
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img
+                                src="productos/producto-02.jpg"
+                                alt="Bowl de navidad"
+                                loading="lazy">
+                        </div>
+
+                        <div class="product-content">
+
+                            <h3
+                                data-es="Bowl de navidad"
+                                data-it="Bowl di Natale">
+                                Bowl de navidad
+                            </h3>
+
+                            <p class="product-price"
+                                data-es="$ 14.000"
+                                data-it="€ 14">
+                                $ 14.000
+                            </p>
+
+                            <button
+                                type="button"
+                                class="course-button"
+                                data-course="Productos - Bowl de navidad"
+                                data-es="CONSULTAR"
+                                data-it="RICHIEDI INFO">
+                                CONSULTAR
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PRODUCTO 3 -->
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img
+                                src="productos/producto-03.jpg"
+                                alt="Llavero Moka"
+                                loading="lazy">
+                        </div>
+
+                        <div class="product-content">
+
+                            <h3
+                                data-es="Llavero Moka"
+                                data-it="Portachiavi Moka">
+                                Llavero Moka
+                            </h3>
+
+                            <p class="product-price"
+                                data-es="$ 3000"
+                                data-it="€ 3">
+                                $ 3.000
+                            </p>
+
+                            <button
+                                type="button"
+                                class="course-button"
+                                data-course="Productos - Llavero Moka"
+                                data-es="CONSULTAR"
+                                data-it="RICHIEDI INFO">
+                                CONSULTAR
+                            </button>
+
+                        </div>
+
+                    </article>
 
                 </div>
 
             </div>
 
-        </section> -->
+        </section>
 
 
         <!-- ================= CONTACTO ================= -->
@@ -770,6 +844,12 @@
                                     data-it="Italiano per Calciatori ⚽">
                                     Italiano para Futbolistas ⚽
                                 </option>
+                                
+                                <option value="Productos"
+                                    data-es="Producto: Nuestros productos"
+                                    data-it="Prodotto: Nostri prodotti">
+                                    Producto: Nuestros productos
+                                </option>
 
                                 <option value="Otras consultas"
                                     data-es="Otras consultas"
@@ -850,7 +930,12 @@
 
 
     <script src="js/script.js"></script>
-
+    <!-- ================= LIGHTBOX MODAL ================= -->
+    <div id="image-modal" class="image-modal" aria-hidden="true">
+        <span class="image-modal-close">&times;</span>
+        <img id="image-modal-content" class="image-modal-img" alt="">
+        <p id="image-modal-caption" class="image-modal-caption"></p>
+    </div>
 </body>
 
 </html>
